@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Mes projets — Liens</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lexend:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <h1>Mes projets</h1>
+      <p class="lead">Une vitrine simple et responsive de vos projets — prête pour une présentation.</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="hero">
+        <h2>Présentez vos liens</h2>
+        <p class="muted">Ajoutez, éditez et ouvrez vos projets. Les données restent dans votre navigateur.</p>
+      </section>
+    <section class="form-section">
+      <form id="project-form">
+        <input type="hidden" id="project-id">
+        <div class="row">
+          <input id="title" placeholder="Titre du projet" required>
+          <input id="url" placeholder="URL (https://...)" type="url" required>
+        </div>
+        <div class="row">
+          <input id="tags" placeholder="Tags (séparés par des virgules)">
+        </div>
+        <div class="row">
+          <textarea id="desc" placeholder="Description (optionnel)"></textarea>
+        </div>
+        <div class="row buttons">
+          <button type="submit" id="save-btn">Ajouter</button>
+          <button type="button" id="cancel-btn">Annuler</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="grid-section">
+      <div id="cards" class="grid" aria-live="polite"></div>
+    </section>
+    </div>
+  </main>
+
+  <footer>
+    <small>Les données sont sauvegardées dans votre navigateur (localStorage).</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
